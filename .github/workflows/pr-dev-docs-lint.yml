@@ -3,7 +3,7 @@ name: Run linters for the developer documentation
 on:
   pull_request:
     branches: 'develop'
-    paths: 'docs/**'
+    paths: 'dev-docs/**'
 
 jobs:
   dev-docs-linter:

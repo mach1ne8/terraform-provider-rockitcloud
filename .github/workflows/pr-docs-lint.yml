@@ -26,3 +26,6 @@ jobs:
 
     - name: Run linters for the docs
       run: make docs-lint
+
+    - name: Check links in the docs
+      run: make docs-link-check

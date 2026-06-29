@@ -233,12 +233,19 @@ docs/
 $ make dev-docs-lint
 ```
 
-`docs/`: проверяется форматирование .md файлов, ошибки в тексте (English)
-и соответствие документации спецификации terraform registry.
+`docs/`: проверяется форматирование .md файлов, ошибки в тексте (English),
+валидность внешних и внутренних ссылок и соответствие документации спецификации terraform registry.
 
 ```
 $ make docs-lint
+$ make docs-link-check
 $ make docscheck
+```
+
+Для проверки ссылок в нескольких директориях можно передать список директорий через `LINK_CHECK_PATHS`:
+
+```
+$ LINK_CHECK_PATHS="docs dev-docs" make docs-link-check
 ```
 
 ### Директория website_unsupported

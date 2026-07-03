@@ -66,7 +66,7 @@ while IFS= read -r LINE; do
   fi
 done < "${output_file}"
 
-if [ "${link_check_status}" -ne 0 ] || grep -q "ERROR:" "${output_file}"; then
+if [ "${link_check_status}" -ne 0 ] || grep -q "ERROR:" "${output_file}" || grep -q "✖" "${output_file}"; then
   echo -e "==================> MARKDOWN LINK CHECK FAILED <=================="
   if [[ $(tail -1 "${error_file}") = *FILE* ]]; then
     sed '$d' "${error_file}"

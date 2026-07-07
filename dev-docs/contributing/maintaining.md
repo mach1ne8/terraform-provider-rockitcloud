@@ -4,9 +4,9 @@
 
 - [Pull Requests](#pull-requests)
     - [Pull Request Review Process](#pull-request-review-process)
-        - Dependency Updates
-            - Go Default Version Update
-            - AWS Go SDK Updates
+        - [Dependency Updates](#dependency-updates)
+            - [Go Default Version Update](#go-default-version-update)
+            - [AWS Go SDK Updates](#aws-go-sdk-updates)
             - [golangci-lint Updates](#golangci-lint-updates)
             - [Terraform Plugin SDK Updates](#terraform-plugin-sdk-updates)
             - [tfproviderdocs Updates](#tfproviderdocs-updates)

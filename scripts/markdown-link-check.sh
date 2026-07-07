@@ -1,7 +1,6 @@
 #!/usr/bin/env bash
 
 # Local script runner for recursive markdown-link-check
-# Based on: https://github.com/gaurav-nelson/github-action-markdown-link-check/blob/master/entrypoint.sh
 
 set -euo pipefail
 

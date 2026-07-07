@@ -26,3 +26,6 @@ jobs:
 
     - name: Run linters for the developer documentation
       run: make dev-docs-lint
+
+    - name: Check links in the docs
+      run: LINK_CHECK_PATHS="dev-docs" make docs-link-check

@@ -1,0 +1,7 @@
+[HTML-style local link](target.html)
+[HTML anchor](target.html#existing-section)
+[AWS-style absolute link](/docs/providers/aws/__linkcheck_test__/target.html)
+[AWS-style absolute link](/docs/providers/aws/__linkcheck_test__/target.html)
+[Valid GitHub](https://github.com/C2Devel/terraform-provider-rockitcloud)
+[Ignored broken external](https://example.com/THIS_PAGE_DOES_NOT_EXIST_999)
+[GHA broken](does-not-exist.md)
